@@ -1,0 +1,917 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑馿影视官网_黑馿影视在线观看_黑馿影视资源库</title>
+<meta name="description" content="黑馿影视官网聚合独家自制剧、短剧、纪实影像与修复片库，提供黑馿影视在线观看入口与黑馿影视资源库检索，多端高清观看、每日更新、正版授权。">
+<meta name="keywords" content="黑馿影视官网,黑馿影视在线观看,黑馿影视资源库,黑馿影视短剧">
+<meta property="og:title" content="黑馿影视官网_黑馿影视在线观看_黑馿影视资源库">
+<meta property="og:description" content="黑馿影视官网聚合自制剧、短剧、纪实影像与修复片库，支持多端高清观看与每日更新。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.heilv-film.example/">
+<style>
+:root{
+  --ink:#14161c;
+  --ink-2:#2a2e3a;
+  --slate:#4a5162;
+  --muted:#77809a;
+  --line:#dde2ec;
+  --bg:#f4f6fb;
+  --bg-2:#ffffff;
+  --brand:#1f3c88;
+  --brand-2:#2f6fed;
+  --brand-3:#7aa2ff;
+  --accent:#e8452f;
+  --gold:#f2b03d;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(20,22,28,.08);
+  --shadow-lg:0 18px 50px rgba(20,22,28,.16);
+  --maxw:1180px;
+  --font:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:var(--font);
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.42vw + 14px,16.5px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+h1,h2,h3,h4{line-height:1.3;margin:0;font-weight:800;letter-spacing:.2px}
+p{margin:0}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- 顶部导航 ---------- */
+.topbar{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:900;font-size:1.18rem;letter-spacing:.5px;color:var(--brand)}
+.logo .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;display:grid;place-items:center;font-size:.92rem;font-weight:900;flex:none;box-shadow:0 6px 16px rgba(47,111,237,.35)}
+.nav-links{display:flex;gap:.2rem;margin-left:auto;align-items:center}
+.nav-links a{padding:.5rem .78rem;border-radius:9px;color:var(--slate);font-size:.94rem;font-weight:600;transition:.22s}
+.nav-links a:hover,.nav-links a:focus-visible{background:#eaf0ff;color:var(--brand);outline:none}
+.nav-links a.is-active{background:var(--brand);color:#fff}
+.nav-extra{display:flex;align-items:center;gap:.5rem}
+.search-mini{display:flex;align-items:center;background:#eef2fa;border:1px solid var(--line);border-radius:999px;padding:.28rem .3rem .28rem .85rem;transition:.22s}
+.search-mini:focus-within{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,111,237,.15)}
+.search-mini input{border:0;background:transparent;outline:none;font-size:.9rem;width:9.5rem;color:var(--ink)}
+.search-mini button{border:0;border-radius:999px;background:var(--brand);color:#fff;padding:.34rem .8rem;font-size:.85rem;font-weight:700;cursor:pointer;transition:.22s}
+.search-mini button:hover{background:var(--brand-2)}
+.burger{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;width:42px;height:42px;cursor:pointer;align-items:center;justify-content:center}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);position:relative;border-radius:2px}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.burger span::before{top:-6px}
+.burger span::after{top:6px}
+.burger[aria-expanded="true"] span{background:transparent}
+.burger[aria-expanded="true"] span::before{transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-45deg)}
+
+/* ---------- 首屏 ---------- */
+.hero{position:relative;overflow:hidden;background:radial-gradient(1100px 520px at 12% -10%,#1f3c88 0%,#141a2e 46%,#0e111c 100%);color:#eef2ff}
+.hero::after{content:"";position:absolute;inset:auto -10% -60% 40%;height:420px;background:radial-gradient(circle,rgba(47,111,237,.35),transparent 62%);pointer-events:none}
+.hero-inner{position:relative;display:grid;grid-template-columns:1.08fr .92fr;gap:2.4rem;align-items:center;padding:clamp(2.6rem,6vw,5rem) 0}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--brand-3);background:rgba(122,162,255,.12);border:1px solid rgba(122,162,255,.3);padding:.34rem .9rem;border-radius:999px}
+.hero h1{font-size:clamp(1.85rem,4.2vw,3.05rem);margin:1rem 0 .9rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#ffd166}
+.hero-lead{color:#c3cbe4;font-size:clamp(.96rem,1.2vw,1.08rem);max-width:36rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.7rem}
+.btn{display:inline-flex;align-items:center;gap:.45rem;border:1px solid transparent;border-radius:11px;padding:.68rem 1.35rem;font-weight:700;font-size:.95rem;cursor:pointer;transition:.22s;background:transparent;color:inherit}
+.btn-primary{background:linear-gradient(135deg,var(--brand-2),#4d8bff);color:#fff;box-shadow:0 10px 26px rgba(47,111,237,.4)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(47,111,237,.5)}
+.btn-ghost{border-color:rgba(255,255,255,.32);color:#e8edff}
+.btn-ghost:hover{background:rgba(255,255,255,.1);border-color:#fff}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2.2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.13)}
+.hero-stats div strong{display:block;font-size:1.4rem;color:#fff;letter-spacing:.4px}
+.hero-stats div span{font-size:.82rem;color:#94a0c4}
+.hero-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:.85rem;box-shadow:var(--shadow-lg)}
+.hero-card img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:14px}
+.hero-card figcaption{padding:.85rem .55rem .35rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:.88rem;color:#c8d1ea}
+.hero-card figcaption b{color:#fff;font-size:.98rem;display:block}
+
+/* ---------- 通用 section ---------- */
+section{padding:clamp(2.6rem,5.5vw,4.4rem) 0}
+.sec-head{max-width:44rem;margin-bottom:2rem}
+.sec-tag{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.6px;color:var(--brand-2);margin-bottom:.6rem;text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,2.05rem);color:var(--ink-2)}
+.sec-head p{color:var(--slate);margin-top:.7rem}
+.alt{background:var(--bg-2)}
+
+/* ---------- 筛选 ---------- */
+.filterbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;background:var(--bg-2);border:1px solid var(--line);border-radius:14px;padding:.7rem .8rem}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;font-size:.88rem;font-weight:700;color:var(--slate);cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip[aria-pressed="true"],.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filterbar .count{margin-left:auto;font-size:.85rem;color:var(--muted)}
+.searchbox{display:flex;gap:.5rem;margin-bottom:1.4rem;flex-wrap:wrap}
+.searchbox input{flex:1 1 15rem;border:1px solid var(--line);border-radius:11px;padding:.68rem 1rem;font-size:.95rem;outline:none;transition:.2s;background:#fff}
+.searchbox input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,111,237,.14)}
+.searchbox button{border:0;border-radius:11px;background:var(--ink-2);color:#fff;padding:.68rem 1.4rem;font-weight:700;cursor:pointer;transition:.2s}
+.searchbox button:hover{background:var(--brand)}
+
+/* ---------- 剧集卡片 grid ---------- */
+.grid{display:grid;gap:1.15rem;grid-template-columns:repeat(auto-fill,minmax(238px,1fr))}
+.card{background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.28s cubic-bezier(.3,.7,.3,1)}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#c7d4f5}
+.card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e8ecf6}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.card:hover .thumb img{transform:scale(1.07)}
+.badge{position:absolute;left:.6rem;top:.6rem;background:rgba(20,22,28,.82);color:#fff;font-size:.74rem;font-weight:700;padding:.2rem .6rem;border-radius:6px;backdrop-filter:blur(4px)}
+.score{position:absolute;right:.6rem;bottom:.6rem;background:rgba(242,176,61,.95);color:#2a1c00;font-weight:900;font-size:.8rem;padding:.15rem .5rem;border-radius:6px}
+.card-body{padding:.95rem 1rem 1.05rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.02rem}
+.card-body p{font-size:.87rem;color:var(--slate);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.8rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.6rem;margin-top:.2rem}
+.mini{display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);background:#fff;border-radius:8px;padding:.22rem .55rem;font-size:.78rem;font-weight:700;color:var(--slate);cursor:pointer;transition:.18s}
+.mini:hover{border-color:var(--brand-3);color:var(--brand)}
+.mini.is-liked{background:#ffeceb;border-color:#ffc4bc;color:var(--accent)}
+.mini.is-saved{background:#eaf0ff;border-color:#bdd0ff;color:var(--brand)}
+.tagline{display:flex;gap:.35rem;flex-wrap:wrap}
+.tagline span{font-size:.72rem;background:#eef2fa;color:var(--slate);border-radius:5px;padding:.1rem .45rem}
+.empty{padding:2.4rem;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* ---------- 特色双栏 ---------- */
+.feat{display:grid;grid-template-columns:1.02fr .98fr;gap:2.2rem;align-items:center}
+.feat-img{border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.feat-img img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.feat ul{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.8rem}
+.feat li{display:flex;gap:.7rem;color:var(--slate);font-size:.94rem}
+.feat li i{flex:none;width:22px;height:22px;border-radius:7px;background:#eaf0ff;color:var(--brand);display:grid;place-items:center;font-style:normal;font-size:.75rem;font-weight:900;margin-top:.2rem}
+
+/* ---------- 时间线 ---------- */
+.timeline{position:relative;margin-left:.6rem;padding-left:1.6rem;border-left:2px solid var(--line);display:grid;gap:1.5rem}
+.timeline::before{content:"";position:absolute;left:-7px;top:0;width:12px;height:12px;border-radius:50%;background:var(--brand-2);box-shadow:0 0 0 4px #e4ecff}
+.tl-item{position:relative;background:var(--bg-2);border:1px solid var(--line);border-radius:12px;padding:1rem 1.15rem;transition:.25s}
+.tl-item:hover{border-color:#c7d4f5;box-shadow:var(--shadow)}
+.tl-item time{font-size:.8rem;font-weight:800;color:var(--brand-2);letter-spacing:.4px}
+.tl-item h3{font-size:1rem;margin:.25rem 0 .35rem}
+.tl-item p{font-size:.9rem;color:var(--slate)}
+
+/* ---------- 数据条 ---------- */
+.stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem}
+.stat{background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.1rem;text-align:center;transition:.25s}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.stat strong{display:block;font-size:clamp(1.5rem,3.2vw,2rem);color:var(--brand);letter-spacing:.5px}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.75rem;max-width:52rem}
+details{background:var(--bg-2);border:1px solid var(--line);border-radius:12px;padding:.15rem .2rem;transition:.22s}
+details[open]{border-color:#c7d4f5;box-shadow:var(--shadow)}
+summary{cursor:pointer;list-style:none;padding:.9rem 1.05rem;font-weight:800;font-size:.97rem;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand-2);font-weight:900;transition:.25s}
+details[open] summary::after{content:"－";transform:rotate(180deg)}
+details p{padding:0 1.05rem 1rem;color:var(--slate);font-size:.92rem}
+
+/* ---------- 反馈 / 入口 ---------- */
+.cta-panel{background:linear-gradient(135deg,#16224a,#1f3c88 55%,#2f6fed);color:#eaf0ff;border-radius:20px;padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;box-shadow:var(--shadow-lg)}
+.cta-panel h2{font-size:clamp(1.3rem,2.4vw,1.9rem);color:#fff}
+.cta-panel p{color:#c2cdf0;margin-top:.7rem;font-size:.95rem}
+.cta-actions{display:flex;flex-direction:column;gap:.7rem}
+.cta-actions .btn{justify-content:center}
+.btn-white{background:#fff;color:var(--brand)}
+.btn-white:hover{background:#eaf0ff;transform:translateY(-2px)}
+
+/* ---------- 底部 ---------- */
+footer{background:#101524;color:#aab5d0;padding:3rem 0 1.5rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer h3{color:#fff;font-size:.98rem;margin-bottom:.85rem;letter-spacing:.4px}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+footer a:hover{color:#fff;text-decoration:underline}
+.foot-brand p{margin-top:.8rem;color:#8b96b3;max-width:24rem}
+.foot-bottom{margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.1);display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;color:#7d88a6;font-size:.84rem}
+
+/* ---------- 悬浮控件 ---------- */
+#toTop{position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.3s;z-index:70}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-2);transform:translateY(-3px)}
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);background:var(--ink);color:#fff;padding:.72rem 1.3rem;border-radius:10px;font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;transition:.28s;z-index:90;box-shadow:var(--shadow-lg);max-width:88vw;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{position:fixed;inset:0;background:rgba(12,15,25,.62);backdrop-filter:blur(3px);display:grid;place-items:center;padding:1rem;opacity:0;pointer-events:none;transition:.25s;z-index:95}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{background:#fff;border-radius:16px;width:min(100%,34rem);padding:1.6rem;box-shadow:var(--shadow-lg);transform:translateY(12px);transition:.28s;max-height:88vh;overflow:auto}
+.modal-mask.show .modal{transform:none}
+.modal h3{font-size:1.15rem;margin-bottom:.6rem}
+.modal p{color:var(--slate);font-size:.92rem}
+.modal .fields{display:grid;gap:.7rem;margin:1rem 0}
+.modal input,.modal textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:.62rem .85rem;font-size:.92rem;font-family:inherit;outline:none;transition:.2s}
+.modal input:focus,.modal textarea:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,111,237,.14)}
+.modal-foot{display:flex;justify-content:flex-end;gap:.6rem}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-card{order:-1}
+  .feat{grid-template-columns:1fr;gap:1.6rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta-panel{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+}
+@media (max-width:768px){
+  .burger{display:inline-flex}
+  .nav-links{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;padding:.5rem .8rem 1rem;gap:.15rem;box-shadow:var(--shadow);display:none}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .8rem}
+  .search-mini input{width:7rem}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:.9rem}
+  .card-body{padding:.8rem .85rem .9rem}
+  .card-body h3{font-size:.95rem}
+  .timeline{padding-left:1.2rem}
+  .foot-grid{grid-template-columns:1fr}
+  .filterbar .count{width:100%;margin-left:0}
+}
+@media (max-width:480px){
+  .search-mini{display:none}
+  .hero-stats div strong{font-size:1.2rem}
+  .grid{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px}
+::selection{background:#cfe0ff;color:var(--ink)}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"黑馿影视官网",
+      "url":"https://www.heilv-film.example/",
+      "inLanguage":"zh-CN",
+      "description":"黑馿影视官网聚合自制剧、短剧、纪实影像与修复片库，提供黑馿影视在线观看入口与资源库检索。",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.heilv-film.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"黑馿影视",
+      "url":"https://www.heilv-film.example/",
+      "logo":"https://www.heilv-film.example/logo.png",
+      "sameAs":["https://www.heilv-film.example/weibo","https://www.heilv-film.example/douyin"],
+      "address":{"@type":"PostalAddress","addressCountry":"CN","addressLocality":"杭州"}
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"黑馿影视官网可以在哪些设备上观看？","acceptedAnswer":{"@type":"Answer","text":"黑馿影视官网提供网页端、移动端网页以及电视投屏三种方式，同一账号可在手机、平板与电脑间同步观看进度。"}},
+        {"@type":"Question","name":"黑馿影视资源库多久更新一次？","acceptedAnswer":{"@type":"Answer","text":"资源库每日更新，工作日更新自制短剧与纪录片章节，每周五集中上架修复版经典影片与海外剧集。"}},
+        {"@type":"Question","name":"黑馿影视在线观看需要注册账号吗？","acceptedAnswer":{"@type":"Answer","text":"部分公共片单支持免登录浏览与试看，收藏、评论和进度同步功能需要注册账号后使用。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="黑馿影视官网首页">
+      <span class="mark">黑</span>
+      <span>黑馿影视</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#featured" class="is-active">精品片库</a>
+      <a href="#library">黑馿影视资源库</a>
+      <a href="#production">自制出品</a>
+      <a href="#news">片单资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">合作与反馈</a>
+    </nav>
+
+    <div class="nav-extra">
+      <form class="search-mini" id="navSearchForm" role="search">
+        <label class="sr-only" for="navSearch">搜索黑馿影视作品</label>
+        <input id="navSearch" type="search" placeholder="搜索片名 / 类型">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-controls="navLinks" aria-expanded="false"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== 首屏 ===== -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">BLACK DONKEY PICTURES · 2026</span>
+        <h1 id="heroTitle">黑馿影视官网：<em>自制剧集</em>与优质影像的一站式观影入口</h1>
+        <p class="hero-lead">
+          黑馿影视官网专注内容本身。我们以自制剧、城市短剧、纪实影像和经典修复片四条产线为核心，把每一部作品放进清晰可检索的黑馿影视资源库，让观众在三步之内找到想看的片，也让好的故事被更多人看见。目前平台已上线 1280 余部正版授权作品，支持多端高清播放与观看进度同步。
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#library">进入资源库</a>
+          <a class="btn btn-ghost" href="#production">了解自制出品</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1280+</strong><span>正版授权作品</span></div>
+          <div><strong>46</strong><span>自制厂牌</span></div>
+          <div><strong>每日 09:00</strong><span>固定更新档期</span></div>
+          <div><strong>4K HDR</strong><span>最高画质支持</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://picsum.photos/seed/heilv-cinema/960/600" alt="黑馿影视官网首页推荐自制剧《夜行档案》的影院级海报画面" loading="eager" width="960" height="600">
+        <figcaption>
+          <span><b>本期主推 · 夜行档案</b>悬疑短剧 · 12 集全</span>
+          <span>豆瓣口碑 8.7</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== 精品片库 ===== -->
+  <section id="featured" aria-labelledby="featuredTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Featured Library</span>
+        <h2 id="featuredTitle">黑馿影视精品片库：按类型筛选，几秒钟找到想看的那一部</h2>
+        <p>片库收录黑馿影视在线观看热度最高的自制剧、短剧、纪录长篇与修复经典。你可以用下方标签快速筛选，也可以直接输入片名或题材关键词检索，筛选结果会实时更新。</p>
+      </div>
+
+      <div class="filterbar" role="group" aria-label="按类型筛选影片">
+        <button class="chip is-active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="drama" aria-pressed="false">自制剧</button>
+        <button class="chip" data-filter="short" aria-pressed="false">短剧</button>
+        <button class="chip" data-filter="doc" aria-pressed="false">纪实</button>
+        <button class="chip" data-filter="classic" aria-pressed="false">修复经典</button>
+        <span class="count" id="favCount">共 8 部作品</span>
+      </div>
+
+      <form class="searchbox" id="librarySearch" role="search">
+        <label class="sr-only" for="searchInput">搜索黑馿影视资源库</label>
+        <input id="searchInput" type="search" placeholder="输入片名、导演或题材，例如：夜行、城市、修复">
+        <button type="submit">检索资源库</button>
+      </form>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-type="drama" data-key="夜行档案 悬疑 都市 自制剧">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/heilv-night/640/420" alt="黑馿影视自制悬疑剧《夜行档案》剧照：雨夜街道与剪影" loading="lazy" width="640" height="420">
+            <span class="badge">自制剧</span><span class="score">8.7</span>
+          </div>
+          <div class="card-body">
+            <h3>夜行档案</h3>
+            <p>一桩跨越十二年的旧案，把城市夜里最安静的角落重新点亮。全剧 12 集，节奏克制、线索扎实。</p>
+            <div class="tagline"><span>悬疑</span><span>都市</span><span>12集</span></div>
+            <div class="card-meta">
+              <span>2026 · 4K</span>
+              <span>
+                <button class="mini like" type="button" data-likes="342">👍 <span class="likes-num">342</span></button>
+                <button class="mini save" type="button">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="short" data-key="十分钟恋爱课 短剧 轻喜剧 竖屏">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/heilv-love/640/420" alt="黑馿影视短剧《十分钟恋爱课》宣传图：暖色调城市咖啡馆场景" loading="lazy" width="640" height="420">
+            <span class="badge">短剧</span><span class="score">8.2</span>
+          </div>
+          <div class="card-body">
+            <h3>十分钟恋爱课</h3>
+            <p>每集十分钟，讲一段没说完的话。竖屏拍摄，适配通勤路上的碎片时间，播出后连续四周占据短剧榜前列。</p>
+            <div class="tagline"><span>轻喜剧</span><span>竖屏</span><span>40集</span></div>
+            <div class="card-meta">
+              <span>2026 · 高清</span>
+              <span>
+                <button class="mini like" type="button" data-likes="518">👍 <span class="likes-num">518</span></button>
+                <button class="mini save" type="button">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="doc" data-key="河口的四季 纪实 自然 纪录片">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/heilv-river/640/420" alt="黑馿影视纪实作品《河口的四季》剧照：清晨河面与捕鱼人" loading="lazy" width="640" height="420">
+            <span class="badge">纪实</span><span class="score">9.1</span>
+          </div>
+          <div class="card-body">
+            <h3>河口的四季</h3>
+            <p>摄制组在长江入海口连续驻扎十一个月，记录水位、鱼群与三代渔民的生活节奏，是国内少见的流域纪实长片。</p>
+            <div class="tagline"><span>自然</span><span>人文</span><span>6集</span></div>
+            <div class="card-meta">
+              <span>2025 · 4K</span>
+              <span>
+                <button class="mini like" type="button" data-likes="271">👍 <span class="likes-num">271</span></button>
+                <button class="mini save" type="button">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="classic" data-key="长街旧梦 修复 经典 黑白电影">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/heilv-street/640/420" alt="经典修复影片《长街旧梦》画面：翻新后的黑白街景与老式电车" loading="lazy" width="640" height="420">
+            <span class="badge">修复经典</span><span class="score">8.9</span>
+          </div>
+          <div class="card-body">
+            <h3>长街旧梦（4K修复版）</h3>
+            <p>从原始胶片逐帧扫描、去噪与重新调色，保留颗粒质感的同时，让半个世纪前的街景重新清晰可辨。</p>
+            <div class="tagline"><span>黑白</span><span>剧情</span><span>修复</span></div>
+            <div class="card-meta">
+              <span>修复于 2026</span>
+              <span>
+                <button class="mini like" type="button" data-likes="196">👍 <span class="likes-num">196</span></button>
+                <button class="mini save" type="button">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="drama" data-key="山海之间 公路 治愈 自制剧">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/heilv-sea/640/420" alt="黑馿影视自制剧《山海之间》镜头：沿海公路上的旅行车" loading="lazy" width="640" height="420">
+            <span class="badge">自制剧</span><span class="score">8.5</span>
+          </div>
+          <div class="card-body">
+            <h3>山海之间</h3>
+            <p>一辆旧车、三段旅程。剧组沿东南海岸线实景拍摄，把旅行与和解拍成一种缓慢而诚实的节奏。</p>
+            <div class="tagline"><span>公路</span><span>治愈</span><span>10集</span></div>
+            <div class="card-meta">
+              <span>2026 · 4K</span>
+              <span>
+                <button class="mini like" type="button" data-likes="389">👍 <span class="likes-num">389</span></button>
+                <button class="mini save" type="button">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="short" data-key="工位对面 职场 短剧 观察">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/heilv-office/640/420" alt="黑馿影视职场短剧《工位对面》剧照：写字楼开放式办公区" loading="lazy" width="640" height="420">
+            <span class="badge">短剧</span><span class="score">8.0</span>
+          </div>
+          <div class="card-body">
+            <h3>工位对面</h3>
+            <p>用极小的场景讲透办公室里的体面与困顿。全季 24 集，每集一个真实到让人会心一笑的观察点。</p>
+            <div class="tagline"><span>职场</span><span>观察</span><span>24集</span></div>
+            <div class="card-meta">
+              <span>2026 · 高清</span>
+              <span>
+                <button class="mini like" type="button" data-likes="452">👍 <span class="likes-num">452</span></button>
+                <button class="mini save" type="button">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="doc" data-key="手工之城 城市 匠人 纪实">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/heilv-craft/640/420" alt="纪实影像《手工之城》画面：匠人在台灯下打磨木料" loading="lazy" width="640" height="420">
+            <span class="badge">纪实</span><span class="score">8.8</span>
+          </div>
+          <div class="card-body">
+            <h3>手工之城</h3>
+            <p>走访六座城市的十二间老作坊，记录那些在快节奏里仍然坚持手工的人，以及他们的订单与传承。</p>
+            <div class="tagline"><span>匠人</span><span>城市</span><span>8集</span></div>
+            <div class="card-meta">
+              <span>2025 · 4K</span>
+              <span>
+                <button class="mini like" type="button" data-likes="233">👍 <span class="likes-num">233</span></button>
+                <button class="mini save" type="button">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="classic" data-key="无声放映厅 collection 修复 默片">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/heilv-silent/640/420" alt="修复经典系列《无声放映厅》封面：老式放映机光柱" loading="lazy" width="640" height="420">
+            <span class="badge">修复经典</span><span class="score">9.0</span>
+          </div>
+          <div class="card-body">
+            <h3>无声放映厅·合集</h3>
+            <p>收录 18 部默片时代代表作，配以新制配乐与原文字幕卡，是了解早期电影语言最直接的一条路径。</p>
+            <div class="tagline"><span>默片</span><span>合集</span><span>18部</span></div>
+            <div class="card-meta">
+              <span>修复于 2026</span>
+              <span>
+                <button class="mini like" type="button" data-likes="165">👍 <span class="likes-num">165</span></button>
+                <button class="mini save" type="button">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState" hidden>暂无匹配的作品，换个关键词试试，或切换上方类型标签查看黑馿影视资源库全部片目。</div>
+    </div>
+  </section>
+
+  <!-- ===== 资源库说明 ===== -->
+  <section id="library" class="alt" aria-labelledby="libraryTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Resource Library</span>
+        <h2 id="libraryTitle">黑馿影视资源库：把片目、版本与清晰度都讲清楚</h2>
+        <p>很多人打开一家影视站点时，最怕的是点进去发现画质模糊、版本混乱、又要重新下载客户端。黑馿影视资源库从一开始就把这三件事写在规则里。</p>
+      </div>
+
+      <div class="feat">
+        <div>
+          <h3 style="font-size:1.2rem;color:var(--ink-2)">一部片子，一条完整的档案</h3>
+          <p style="color:var(--slate);margin-top:.7rem">
+            在资源库中，每部作品都有独立的档案页：标明出品方、导演与主创、拍摄年份、原始规格、可提供的播放清晰度，以及是否属于修复版本。观众在黑馿影视在线观看时，可以直接在播放器右上角切换“标准 / 高清 / 4K”，不必反复试错。对偏爱版本细节的影迷，我们额外标注了音轨语言与字幕语言，方便按需选择。
+          </p>
+          <p style="color:var(--slate);margin-top:.7rem">
+            检索方式也做了简化：支持按片名、题材、年份、厂牌四个维度叠加筛选，输入关键词后即时反馈结果数量。片库规模目前为 1280 余部，其中自制内容 96 部、短剧 210 部、纪实 140 部、修复经典 320 部，其余为正版引进剧集与专题合集。
+          </p>
+          <ul>
+            <li><i>1</i><span>版本清晰：正片、修复版、导演剪辑版分列，避免观众误入口碑不同的版本。</span></li>
+            <li><i>2</i><span>画质透明：清晰度标签与码率区间直接展示，弱网环境下自动降级并保留进度。</span></li>
+            <li><i>3</i><span>更新规律：工作日 09:00 更新短剧与纪实章节，周五 20:00 上架修复经典与引进剧集。</span></li>
+            <li><i>4</i><span>无扰播放：正片与片前广告时长控制在 15 秒内，播放中间不插播。</span></li>
+          </ul>
+        </div>
+        <div class="feat-img">
+          <img src="https://picsum.photos/seed/heilv-archive/800/600" alt="黑馿影视资源库档案页示意：胶片盒与分类标签整齐排列" loading="lazy" width="800" height="600">
+        </div>
+      </div>
+
+      <div class="stats-grid" style="margin-top:2.4rem">
+        <div class="stat"><strong>1280+</strong><span>资源库在架作品</span></div>
+        <div class="stat"><strong>96</strong><span>自制内容</span></div>
+        <div class="stat"><strong>320</strong><span>修复经典影片</span></div>
+        <div class="stat"><strong>0.8s</strong><span>首帧平均加载时间</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 自制出品 ===== -->
+  <section id="production" aria-labelledby="productionTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Original Production</span>
+        <h2 id="productionTitle">黑馿影视自制出品：从杭州市中心的一间剪辑室开始</h2>
+        <p>黑馿影视的自制厂牌成立于 2019 年，团队规模年均控制在 40 人以内，坚持“小团队、长周期、实景拍”的方式。我们更愿意花三个月打磨一个 12 集的剧本，而不是三个月同时铺开六个项目。</p>
+      </div>
+
+      <div class="feat" style="direction:rtl">
+        <div class="feat-img" style="direction:ltr">
+          <img src="https://picsum.photos/seed/heilv-studio/800/600" alt="黑馿影视自制厂牌拍摄现场：摄影机、灯光与导演监视器" loading="lazy" width="800" height="600">
+        </div>
+        <div style="direction:ltr">
+          <h3 style="font-size:1.2rem;color:var(--ink-2)">四条产线，各有各的节奏</h3>
+          <p style="color:var(--slate);margin-top:.7rem">
+            <b>自制剧线</b>每年只做两到三部，题材集中在都市悬疑与生活观察；<b>短剧线</b>强调“十分钟一集”的强节奏，主要服务通勤与睡前场景；<b>纪实线</b>以长周期驻点拍摄为主，一个选题通常准备两年以上；<b>修复线</b>与资料机构合作，对老胶片进行扫描、去噪与重新调色。
+          </p>
+          <p style="color:var(--slate);margin-top:.7rem">
+            选角上，我们倾向于给有舞台经验的演员足够空间，也愿意启用第一次面对镜头的新人。拍摄期普遍采用实景搭景结合，减少棚拍带来的塑料感。2026 年计划推出 4 部自制剧、3 部纪实长片与 2 个修复专题，其中《夜行档案》第二季已完成粗剪。
+          </p>
+          <ul>
+            <li><i>a</i><span>编剧优先：项目立项以剧本完成度为门槛，不边写边拍。</span></li>
+            <li><i>b</i><span>实景拍摄：城市自带的纹理，比任何美术搭景都更有说服力。</span></li>
+            <li><i>c</i><span>声音打磨：全部自制剧采用现场同期录音与后期混音双流程。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 资讯时间线 ===== -->
+  <section id="news" class="alt" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">News &amp; Schedule</span>
+        <h2 id="newsTitle">片单资讯与更新档期</h2>
+        <p>这里是黑馿影视官网对近期动态的集中说明：哪些片目上线、哪些项目开机、哪些修复工作完成。信息以实际站内更新为准，档期如有调整会在本栏同步。</p>
+      </div>
+
+      <div class="timeline">
+        <article class="tl-item">
+          <time datetime="2026-12-02">2026 年 12 月 2 日</time>
+          <h3>《夜行档案》第二季进入混音阶段</h3>
+          <p>第二季共 10 集，延续第一季的双线叙事结构，新增一位来自媒体的调查记者角色。目前画面粗剪完成，预计 2027 年第一季度上线黑馿影视资源库。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-11-27">2026 年 11 月 27 日</time>
+          <h3>修复专题“长街旧梦”上线 4K 版本</h3>
+          <p>本次修复基于原始 35 毫米反转片，扫描精度 6K，后期完成逐帧去划痕与两次调色校验。修复版同时提供原声评论音轨，点击卡片可直接进入档案页。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>短剧《工位对面》全季上线</h3>
+          <p>24 集一次性放出，采用竖屏与横屏双版本，横屏版保留更完整的空间调度。用户可在播放器内自由切换画幅，观看记录自动同步。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-11-05">2026 年 11 月 5 日</time>
+          <h3>纪实新作《河口的四季》杀青</h3>
+          <p>摄制组在长江入海口完成十一个月的驻点拍摄，累计素材 460 小时。影片将以六集形式呈现四季变化，配乐由现场环境声采样改编而成。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-10-21">2026 年 10 月 21 日</time>
+          <h3>黑馿影视资源库检索功能升级</h3>
+          <p>新增题材标签筛选与年份区间过滤，搜索结果可按上线时间与口碑排序。弱网环境下页面自动降低图片加载优先级，保障首屏响应。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2 id="faqTitle">关于黑馿影视官网的常见问题</h2>
+        <p>以下问题整理了用户在观看与检索过程中最常提及的几类情况，点击标题可以展开查看详细说明。</p>
+      </div>
+
+      <div class="faq">
+        <details open>
+          <summary>黑馿影视官网支持哪些设备观看？</summary>
+          <p>网页端、移动端网页与电视投屏三种方式均已支持。同一账号在手机、平板与电脑之间可同步观看记录，切换设备时会从上次停下的位置继续播放。电视端可通过同一局域网内的投屏按钮直接推送。</p>
+        </details>
+        <details>
+          <summary>黑馿影视资源库多久更新一次？</summary>
+          <p>资源库每日更新。工作日 09:00 上架短剧与纪实章节，周五 20:00 集中更新修复经典与引进剧集。节假日期间会提前发布档期说明，具体以片单资讯栏为准。</p>
+        </details>
+        <details>
+          <summary>黑馿影视在线观看需要注册账号吗？</summary>
+          <p>公共片单支持免登录浏览与试看，收藏、点赞、评论以及进度同步需要注册账号。注册仅需手机号或邮箱，不强制绑定其他信息。</p>
+        </details>
+        <details>
+          <summary>观看时画质模糊或卡顿怎么办？</summary>
+          <p>建议先在播放器右上角切换清晰度，弱网环境下系统会自动降级并保留播放进度。若仍出现卡顿，可尝试关闭其他标签页、切换网络，或在常见问题下方提交反馈，我们会在工作时间内回复。</p>
+        </details>
+        <details>
+          <summary>如何把喜欢的作品推荐给平台？</summary>
+          <p>点击页面的“投稿与推荐”入口，填写作品名称、来源与推荐理由即可。通过初筛的推荐会进入选片会讨论，入选结果会在片单资讯栏公布。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 合作与反馈 ===== -->
+  <section id="join" class="alt" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-panel">
+        <div>
+          <h2 id="joinTitle">合作、投稿与反馈</h2>
+          <p>
+            如果你是内容创作者，欢迎把作品推荐给黑馿影视；如果你是版权方或机构，欢迎洽谈授权与联合出品；如果你在观看中遇到任何问题，也请直接告诉我们。黑馿影视官网的所有反馈都会在 48 小时内收到人工回复。
+          </p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-white" type="button" id="openSubmit">投稿与推荐</button>
+          <button class="btn btn-ghost" type="button" id="openReport">问题反馈</button>
+          <button class="btn btn-ghost" type="button" id="copyLink">复制官网链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h3>黑馿影视官网</h3>
+        <p>黑馿影视以自制剧、短剧、纪实影像与修复经典为核心内容，持续建设可检索的黑馿影视资源库，为观众提供稳定、清晰、少打扰的观影体验。</p>
+      </div>
+      <div>
+        <h3>内容频道</h3>
+        <ul>
+          <li><a href="#featured">精品片库</a></li>
+          <li><a href="#library">黑馿影视资源库</a></li>
+          <li><a href="#production">自制出品</a></li>
+          <li><a href="#news">片单资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于平台</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">合作与反馈</a></li>
+          <li><a href="#top">返回首屏</a></li>
+          <li><a href="#news">更新档期</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与支持</h3>
+        <ul>
+          <li>合作邮箱：biz@heilv-film.example</li>
+          <li>反馈邮箱：support@heilv-film.example</li>
+          <li>办公地址：杭州市滨江区</li>
+          <li>服务时间：每日 09:00–21:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 黑馿影视官网 保留所有权利</span>
+      <span>内容版权归原作者及出品方所有 · 站内影像仅用于介绍与推荐</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿与推荐</h3>
+    <p id="modalDesc">请填写作品信息，我们会在三个工作日内完成初筛并回复。</p>
+    <div class="fields" id="modalFields">
+      <label class="sr-only" for="fName">作品名称或问题摘要</label>
+      <input id="fName" type="text" placeholder="作品名称 / 问题摘要">
+      <label class="sr-only" for="fDetail">补充说明</label>
+      <textarea id="fDetail" rows="4" placeholder="补充说明：来源、推荐理由或问题出现的具体场景"></textarea>
+    </div>
+    <div class="modal-foot">
+      <button class="btn" style="border-color:var(--line);color:var(--slate)" type="button" id="modalCancel">取消</button>
+      <button class="btn btn-primary" type="button" id="modalConfirm">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      Array.prototype.forEach.call(navLinks.querySelectorAll('a'), function(a){ a.classList.remove('is-active'); });
+      e.target.classList.add('is-active');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 分类筛选 + 搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyState = document.getElementById('emptyState');
+  var favCountEl = document.getElementById('favCount');
+  var searchInput = document.getElementById('searchInput');
+  var currentType = 'all';
+  var currentQuery = '';
+
+  function applyFilter(){
+    var q = currentQuery.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var typeOk = (currentType === 'all') || (card.dataset.type === currentType);
+      var keyOk = !q || (card.dataset.key || '').toLowerCase().indexOf(q) > -1;
+      var show = typeOk && keyOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyState.hidden = shown > 0;
+    favCountEl.textContent = '共 ' + shown + ' 部作品';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('is-active');
+      chip.setAttribute('aria-pressed','true');
+      currentType = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  document.getElementById('librarySearch').addEventListener('submit', function(e){
+    e.preventDefault();
+    currentQuery = searchInput.value;
+    applyFilter();
+    showToast(currentQuery.trim() ? '已按“' + currentQuery.trim() + '”检索黑馿影视资源库' : '已显示资源库全部作品');
+  });
+  searchInput.addEventListener('input', function(){
+    currentQuery = searchInput.value;
+    applyFilter();
+  });
+
+  /* 顶部迷你搜索：跳转到片库并过滤 */
+  document.getElementById('navSearchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = document.getElementById('navSearch').value.trim();
+    searchInput.value = val;
+    currentQuery = val;
+    applyFilter();
+    document.getElementById('featured').scrollIntoView({behavior:'smooth'});
+    showToast(val ? '正在检索“' + val + '”' : '已显示全部片目');
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.getElementById('cardGrid').addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var numEl = btn.querySelector('.likes-num');
+      var base = parseInt(btn.dataset.likes, 10) || 0;
+      var liked = btn.classList.toggle('is-liked');
+      numEl.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞，感谢支持黑馿影视作品' : '已取消点赞');
+    }
+
+    if(btn.classList.contains('save')){
+      var saved = btn.classList.toggle('is-saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹，可在个人中心查看' : '已取消收藏');
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 弹窗 ---------- */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var fName = document.getElementById('fName');
+  var fDetail = document.getElementById('fDetail');
+
+  function openModal(title, desc, namePlaceholder, detailPlaceholder){
+    modalTitle.textContent = title;
+    modalDesc.textContent = desc;
+    fName.placeholder = namePlaceholder;
+    fDetail.placeholder = detailPlaceholder;
+    fName.value = '';
+    fDetail.value = '';
+    mask.classList.add('show');
+    fName.focus();
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+
+  document.getElementById('openSubmit').addEventListener('click', function(){
+    openModal('投稿与推荐','请填写作品信息，我们会在三个工作日内完成初筛并回复。','作品名称','补充说明：来源、推荐理由或主创信息');
+  });
+  document.getElementById('openReport').addEventListener('click', function(){
+    openModal('问题反馈','描述你遇到的情况，我们会尽快核查并回复。','问题摘要','补充说明：播放设备、时间点、具体现象');
+  });
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  document.getElementById('modalConfirm').addEventListener('click', function(){
+    if(!fName.value.trim()){
+      showToast('请先填写名称或摘要');
+      fName.focus();
+      return;
+    }
+    closeModal();
+    showToast('提交成功，感谢你对黑馿影视官网的支持');
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('官网链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  });
+
+  /* ---------- 初始化计数 ---------- */
+  applyFilter();
+})();
+</script>
+</body>
+  </html>
