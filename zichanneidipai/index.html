@@ -1,0 +1,892 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>自产内地拍_国产自主拍摄影像平台_内地原创摄影作品</title>
+<meta name="description" content="自产内地拍是专注内地原创影像内容的品牌平台，汇集国产自主拍摄的摄影作品、纪实短片与创作团队，提供项目合作与影像版权服务。">
+<meta name="keywords" content="自产内地拍,国产自主拍摄,内地原创摄影,影像创作平台">
+<meta name="author" content="自产内地拍">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.zichannedipai.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="自产内地拍_国产自主拍摄影像平台_内地原创摄影作品">
+<meta property="og:description" content="自产内地拍是专注内地原创影像内容的品牌平台，汇集国产自主拍摄的摄影作品、纪实短片与创作团队。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "自产内地拍",
+  "alternateName": "自产内地拍影像平台",
+  "url": "https://www.zichannedipai.example/",
+  "description": "自产内地拍是专注内地原创影像内容的品牌平台，汇集国产自主拍摄的摄影作品、纪实短片与创作团队。",
+  "foundingDate": "2019-04-18",
+  "areaServed": "CN",
+  "slogan": "从内地出发，用镜头记录真实",
+  "sameAs": ["https://weibo.com/zichannedipai", "https://www.douyin.com/zichannedipai"]
+}
+</script>
+<style>
+:root{
+  --brand:#1b6f6a;
+  --brand-deep:#0f4a47;
+  --brand-soft:#e3f1ef;
+  --accent:#e07a3f;
+  --accent-soft:#fbeade;
+  --ink:#152829;
+  --ink-2:#3c5557;
+  --line:#d5e2e1;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --shadow:0 8px 28px rgba(21,40,41,.08);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,3.4vw,2.7rem)}
+h2{font-size:clamp(1.35rem,2.4vw,2rem)}
+h3{font-size:clamp(1.08rem,1.6vw,1.28rem)}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+.container{width:min(1180px,92%);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;position:fixed;background:#fff;padding:8px 14px;border-radius:8px;z-index:999;box-shadow:var(--shadow)}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(246,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;letter-spacing:.04em;color:var(--brand-deep)}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;letter-spacing:0;
+}
+nav.main{display:flex;gap:1.4rem;align-items:center}
+nav.main a{font-size:.95rem;color:var(--ink-2);padding:.3rem 0;border-bottom:2px solid transparent;transition:.2s}
+nav.main a:hover,nav.main a:focus-visible{color:var(--brand-deep);border-bottom-color:var(--accent);outline:none}
+.nav-actions{display:flex;align-items:center;gap:.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border:1px solid transparent;border-radius:999px;cursor:pointer;
+  font-family:inherit;font-size:.92rem;font-weight:600;
+  padding:.55rem 1.15rem;transition:.2s;background:var(--brand);color:#fff;
+}
+.btn:hover{background:var(--brand-deep);transform:translateY(-1px);color:#fff}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.btn.ghost{background:transparent;color:var(--brand-deep);border-color:var(--line)}
+.btn.ghost:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.menu-toggle{display:none;background:transparent;border:1px solid var(--line);border-radius:10px;padding:.45rem .6rem;cursor:pointer;color:var(--ink)}
+.menu-toggle:focus-visible{outline:3px solid var(--accent)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(224,122,63,.22),transparent 60%),
+    linear-gradient(160deg,#0f4a47 0%,#1b6f6a 55%,#2c8a80 100%);
+  color:#eaF6f4;
+  padding:clamp(3.2rem,7vw,5.6rem) 0 clamp(2.6rem,6vw,4.4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -8% -42% -8%;height:70%;
+  background:radial-gradient(closest-side,rgba(255,255,255,.14),transparent);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center;position:relative;z-index:2}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero h1 em{font-style:normal;color:#ffd9bd}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.14rem);color:#d3e9e6;max-width:34em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;list-style:none;padding:0}
+.hero-tags li{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.24);padding:.28rem .8rem;border-radius:999px;font-size:.85rem;color:#f1fbf9}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem}
+.hero-cta .btn{background:#fff;color:var(--brand-deep)}
+.hero-cta .btn:hover{background:#ffd9bd;color:var(--brand-deep)}
+.hero-cta .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+.hero-cta .btn.ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:20px;box-shadow:0 22px 50px rgba(4,26,25,.4);
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-badge{
+  position:absolute;left:-10px;bottom:-14px;background:#fff;color:var(--ink);
+  border-radius:14px;padding:.65rem .95rem;box-shadow:var(--shadow);
+  font-size:.82rem;display:flex;align-items:center;gap:.5rem;
+}
+.hero-badge strong{color:var(--brand-deep);font-size:1.05rem}
+
+/* section basics */
+section{padding:clamp(2.8rem,6vw,4.6rem) 0}
+.sec-head{max-width:44rem;margin-bottom:2rem}
+.sec-head .eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.18em;color:var(--accent);font-weight:700;margin-bottom:.4rem;text-transform:uppercase}
+.sec-head h2{color:var(--brand-deep)}
+.sec-head p{color:var(--ink-2)}
+
+/* stats */
+.stats{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:2rem 0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--brand-deep);line-height:1.1}
+.stat span{font-size:.86rem;color:var(--ink-2)}
+
+/* works / filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.8rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem .95rem;font-size:.88rem;cursor:pointer;
+  font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 8px rgba(21,40,41,.04);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bcd8d5}
+.card:focus-within{border-color:var(--brand)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s ease}
+.card:hover img{transform:scale(1.04)}
+.card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.35rem;font-size:1.06rem;color:var(--brand-deep)}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin-bottom:.7rem}
+.card-meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#5d7779}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.25rem .7rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;
+  font-family:inherit;display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#b5541f}
+.empty-tip{display:none;text-align:center;color:var(--ink-2);padding:2rem 0;font-size:.95rem}
+.empty-tip.show{display:block}
+
+/* about + features */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.split img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.feature-list{list-style:none;padding:0;margin:0;display:grid;gap:.9rem}
+.feature-list li{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:.85rem 1rem;display:flex;gap:.8rem;align-items:flex-start;
+}
+.feature-list .ico{
+  flex:0 0 auto;width:30px;height:30px;border-radius:9px;background:var(--brand-soft);
+  color:var(--brand-deep);display:grid;place-items:center;font-weight:800;font-size:.9rem;
+}
+.feature-list strong{display:block;color:var(--brand-deep);font-size:.97rem}
+.feature-list span{font-size:.88rem;color:var(--ink-2)}
+
+/* team */
+.team{background:linear-gradient(180deg,#eef7f5 0%,var(--bg) 100%)}
+.team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.person{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.1rem;text-align:center;transition:.25s;
+}
+.person:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.person img{width:96px;height:96px;border-radius:50%;object-fit:cover;margin:0 auto .8rem}
+.person h3{font-size:1rem;margin-bottom:.15rem;color:var(--brand-deep)}
+.person .role{font-size:.82rem;color:var(--accent);font-weight:700;margin-bottom:.5rem}
+.person p{font-size:.85rem;color:var(--ink-2);margin:0}
+.person-link{margin-top:.8rem;display:inline-block;font-size:.84rem;font-weight:600;background:transparent;border:none;cursor:pointer;color:var(--brand);font-family:inherit;padding:.2rem}
+.person-link:hover{color:var(--accent);text-decoration:underline}
+.person-link:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* news */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:1.1rem 1.2rem;display:flex;gap:1rem;align-items:flex-start;transition:.2s;
+}
+.news-item:hover{border-color:#bcd8d5;box-shadow:0 4px 16px rgba(21,40,41,.06)}
+.news-date{
+  flex:0 0 auto;text-align:center;background:var(--brand-soft);color:var(--brand-deep);
+  border-radius:10px;padding:.5rem .7rem;font-weight:800;line-height:1.2;min-width:64px;
+}
+.news-date small{display:block;font-size:.7rem;font-weight:600;opacity:.8}
+.news-item h3{font-size:1rem;margin-bottom:.25rem;color:var(--brand-deep)}
+.news-item p{font-size:.88rem;color:var(--ink-2);margin:0}
+.news-item .tag{display:inline-block;font-size:.75rem;color:var(--accent);background:var(--accent-soft);border-radius:999px;padding:.1rem .55rem;margin-right:.4rem}
+
+/* faq */
+.faq{max-width:52rem;margin:0 auto}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--card);margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:700;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-q .arrow{transition:transform .25s;color:var(--accent);font-size:1.1rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+.faq-a p{font-size:.92rem;color:var(--ink-2);padding:.2rem 0 1rem;margin:0}
+.faq-item.open .faq-a{max-height:340px}
+
+/* contact + form */
+.contact{background:var(--brand-deep);color:#e7f4f2}
+.contact h2{color:#fff}
+.contact .sec-head .eyebrow{color:#ffc79f}
+.contact .sec-head p{color:#bfdedb}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem)}
+.form-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:1.5rem}
+.form-card label{display:block;font-size:.85rem;margin-bottom:.3rem;color:#d6ebe8;font-weight:600}
+.form-card input,.form-card textarea{
+  width:100%;border-radius:10px;border:1px solid rgba(255,255,255,.24);
+  background:rgba(255,255,255,.1);color:#fff;padding:.65rem .8rem;font-family:inherit;
+  font-size:.92rem;margin-bottom:.9rem;
+}
+.form-card input::placeholder,.form-card textarea::placeholder{color:#9dc2bf}
+.form-card input:focus,.form-card textarea:focus{outline:2px solid #ffc79f;outline-offset:1px;background:rgba(255,255,255,.16)}
+.form-card textarea{resize:vertical;min-height:96px}
+.form-note{font-size:.8rem;color:#9dc2bf;margin:.6rem 0 0}
+.info-list{list-style:none;padding:0;margin:0 0 1.4rem;display:grid;gap:.7rem}
+.info-list li{display:flex;gap:.7rem;font-size:.93rem;color:#d6ebe8}
+.info-list .k{color:#ffc79f;font-weight:700;flex:0 0 5.5em}
+.share-box{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.share-box .btn{border-color:rgba(255,255,255,.4);background:rgba(255,255,255,.1);color:#fff}
+.share-box .btn:hover{background:rgba(255,255,255,.22);color:#fff}
+
+/* footer */
+footer.site{background:#0b3735;color:#b8d4d1;padding:2.6rem 0 1.4rem;font-size:.88rem}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+footer.site h3{color:#fff;font-size:.95rem;margin-bottom:.8rem}
+footer.site a{color:#b8d4d1}
+footer.site a:hover{color:#ffc79f}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.1rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#8fb3b0}
+
+/* toast & modal & top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:300;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(11,40,39,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:400;
+}
+.modal.show{display:flex}
+.modal-box{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.6rem 1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.28);position:relative;
+}
+.modal-box h3{color:var(--brand-deep);margin-bottom:.5rem}
+.modal-box p{font-size:.92rem;color:var(--ink-2)}
+.modal-close{
+  position:absolute;top:.7rem;right:.8rem;background:transparent;border:none;
+  font-size:1.3rem;cursor:pointer;color:var(--ink-2);line-height:1;padding:.2rem .4rem;border-radius:6px;
+}
+.modal-close:hover{color:var(--accent)}
+.modal-close:focus-visible{outline:3px solid var(--accent)}
+#toTop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);cursor:pointer;
+  box-shadow:var(--shadow);display:grid;place-items:center;font-size:1.1rem;z-index:200;
+  opacity:0;pointer-events:none;transition:.3s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-soft)}
+#toTop:focus-visible{outline:3px solid var(--accent)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{order:-1;max-width:560px}
+  .work-grid{grid-template-columns:repeat(2,1fr)}
+  .team-grid{grid-template-columns:repeat(2,1fr)}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:1.4rem}
+  .split{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;background:#fff;border-bottom:1px solid var(--line);
+    padding:1rem 5%;gap:.2rem;box-shadow:0 18px 30px rgba(21,40,41,.1);
+  }
+  nav.main.open{display:flex}
+  nav.main a{padding:.7rem 0;width:100%;border-bottom:1px solid var(--line);font-size:1rem}
+  nav.main a:last-child{border-bottom:none}
+  .menu-toggle{display:inline-flex}
+  .nav-actions .btn.submit-btn{display:none}
+  .work-grid{grid-template-columns:1fr}
+  .team-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .news-item{flex-direction:column}
+  .news-date{min-width:0;display:inline-flex;gap:.4rem;align-items:baseline}
+  .news-date small{display:inline}
+  section{padding:2.6rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="自产内地拍 首页">
+      <span class="mark" aria-hidden="true">拍</span>
+      自产内地拍
+    </a>
+    <nav class="main" id="navMain" aria-label="主导航">
+      <a href="#works">作品精选</a>
+      <a href="#about">平台理念</a>
+      <a href="#team">创作团队</a>
+      <a href="#news">影像资讯</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">合作洽谈</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn ghost submit-btn" id="openSubmit" type="button">投稿入口</button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="navMain" aria-label="展开导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<div id="top"></div>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <h1 id="heroTitle">自产内地拍：从内地出发，<em>用自主镜头</em>记录真实影像</h1>
+        <p class="lead">自产内地拍是一个立足内地、坚持国产自主拍摄的原创影像平台。我们汇聚内地摄影师、纪录片导演与后期团队，把城市街巷、山川人文与产业现场的真实质感，转化为可被观看、可被传播、可被珍藏的影像作品。从策划到成片，每一步都由自产内地拍团队亲自完成。</p>
+        <ul class="hero-tags">
+          <li>国产自主拍摄</li>
+          <li>内地原创摄影</li>
+          <li>纪实短片</li>
+          <li>影像版权服务</li>
+        </ul>
+        <div class="hero-cta">
+          <a class="btn" href="#works">浏览作品精选</a>
+          <a class="btn ghost" href="#contact">了解合作方式</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1502982720700-bfff97f2ecac?auto=format&fit=crop&w=900&q=70" alt="自产内地拍团队在内地城市街头进行自主拍摄的摄影师身影" loading="eager" width="900" height="675">
+        <div class="hero-badge">
+          <strong>7 年</strong>
+          <span>持续深耕内地原创影像</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats" aria-label="平台数据概览">
+    <div class="container stats-grid">
+      <div class="stat"><b>1,280+</b><span>自产内地拍原创作品</span></div>
+      <div class="stat"><b>36</b><span>覆盖内地城市与地区</span></div>
+      <div class="stat"><b>210</b><span>签约内地摄影师与导演</span></div>
+      <div class="stat"><b>98%</b><span>合作方续约与推荐率</span></div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Selected Works</span>
+        <h2 id="worksTitle">自产内地拍作品精选</h2>
+        <p>以下作品均由自产内地拍团队独立策划与自主拍摄，涵盖城市纪实、人文肖像、产业纪录与自然风光。使用下方标签可以快速筛选你关心的内地原创影像类型。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="作品类型筛选">
+        <button class="chip active" type="button" data-filter="all" aria-pressed="true">全部作品</button>
+        <button class="chip" type="button" data-filter="city" aria-pressed="false">城市纪实</button>
+        <button class="chip" type="button" data-filter="portrait" aria-pressed="false">人文肖像</button>
+        <button class="chip" type="button" data-filter="industry" aria-pressed="false">产业纪录</button>
+        <button class="chip" type="button" data-filter="nature" aria-pressed="false">自然风光</button>
+      </div>
+
+      <div class="work-grid" id="workGrid">
+        <article class="card" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=70" alt="自产内地拍城市纪实作品：清晨内地老城区街巷与行人" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>《晨巷》城市纪实系列</h3>
+            <p>以一座内地老城区的早市为线索，记录摊主、行人与晨光交叠的日常，由自产内地拍摄影组连续跟拍 21 天完成。</p>
+            <div class="card-meta">
+              <span>城市纪实 · 2026</span>
+              <button class="like-btn" type="button" data-likes="186" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="count">186</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="portrait">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=70" alt="自产内地拍人文肖像作品：内地手工艺人面对面人物特写" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>《匠人面孔》人文肖像</h3>
+            <p>走进内地手工作坊，用自然光肖像呈现木作、织染与陶艺匠人的手与眼神，全部由自产内地拍自有设备拍摄。</p>
+            <div class="card-meta">
+              <span>人文肖像 · 2026</span>
+              <button class="like-btn" type="button" data-likes="243" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="count">243</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="industry">
+          <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=700&q=70" alt="自产内地拍产业纪录作品：内地制造车间里的技术人员" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>《车间之光》产业纪录</h3>
+            <p>聚焦内地制造业生产线，跟拍一线技术人员的班次与协作，展现国产自主拍摄视角下的产业现场质感。</p>
+            <div class="card-meta">
+              <span>产业纪录 · 2025</span>
+              <button class="like-btn" type="button" data-likes="157" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="count">157</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="nature">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="自产内地拍自然风光作品：内地山峦云雾与晨间光线" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>《山脊线》自然风光</h3>
+            <p>在海拔与天气窗口之间等待光线，自产内地拍风光组用四季素材呈现内地山脊的层叠与呼吸感。</p>
+            <div class="card-meta">
+              <span>自然风光 · 2025</span>
+              <button class="like-btn" type="button" data-likes="312" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="count">312</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=700&q=70" alt="自产内地拍城市纪实作品：内地城市夜景与轻轨穿行" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>《夜行线》城市轨道纪实</h3>
+            <p>从末班车到清晨首班车，记录内地城市轨道交通中的夜班工作人员，自产内地拍以固定机位完成长时段拍摄。</p>
+            <div class="card-meta">
+              <span>城市纪实 · 2025</span>
+              <button class="like-btn" type="button" data-likes="198" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="count">198</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="portrait">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=700&q=70" alt="自产内地拍人文肖像作品：内地青年创作者自然光面部特写" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>《她们的镜头》创作者肖像</h3>
+            <p>以内地女性影像创作者为主角，谈拍摄与生活的关系，肖像与访谈均由自产内地拍自主拍摄与剪辑。</p>
+            <div class="card-meta">
+              <span>人文肖像 · 2026</span>
+              <button class="like-btn" type="button" data-likes="276" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="count">276</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">该分类下暂无作品，试试切换到「全部作品」。</p>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="split">
+        <div>
+          <div class="sec-head">
+            <span class="eyebrow">Our Approach</span>
+            <h2 id="aboutTitle">为什么坚持自产内地拍</h2>
+          </div>
+          <p>自产内地拍自成立起就把「自主拍摄」当作底线。我们不用来源不明的素材拼贴，也不把拍摄外包给不了解内地语境的团队，而是由自有摄影师与导演从选题、勘景、拍摄到后期，全流程完成。这样做的好处是：画面里的细节更可信，人物的状态更自然，作品在不同平台传播时也更经得起追问。</p>
+          <p>内地幅员辽阔，同一条街、同一座厂房、同一片山谷，在不同时间与光线下会呈现完全不同的质感。自产内地拍愿意花时间蹲守这些变化，把「真实」当作最重要的影像资产，也让国产自主拍摄成为一种可被信任的创作标准。</p>
+          <ul class="feature-list">
+            <li><span class="ico" aria-hidden="true">1</span><div><strong>全流程自主拍摄</strong><span>选题、勘景、拍摄、剪辑、调色均由自产内地拍团队完成，责任清晰。</span></div></li>
+            <li><span class="ico" aria-hidden="true">2</span><div><strong>内地语境优先</strong><span>尊重拍摄对象的生活节奏与表达习惯，不做摆拍式修饰。</span></div></li>
+            <li><span class="ico" aria-hidden="true">3</span><div><strong>器材与素材自有</strong><span>关键素材保留原始文件与拍摄记录，便于版权核验与二次合作。</span></div></li>
+            <li><span class="ico" aria-hidden="true">4</span><div><strong>可交付的影像服务</strong><span>从品牌纪录到城市宣传片，提供清晰排期、样片与成片交付标准。</span></div></li>
+          </ul>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=800&q=70" alt="自产内地拍工作现场：摄影师在内地户外调整机位与镜头" loading="lazy" width="800" height="640">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section id="team" class="team" aria-labelledby="teamTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Crew</span>
+        <h2 id="teamTitle">自产内地拍创作团队</h2>
+        <p>影像的可信度来自具体的人。以下是自产内地拍的核心创作者，他们长期在内地不同城市与场景中工作，点击可查看更详细的创作信息。头像与简介会随项目更新。</p>
+      </div>
+      <div class="team-grid">
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?auto=format&fit=crop&w=200&q=70" alt="自产内地拍摄影指导林舟的工作肖像" loading="lazy" width="200" height="200">
+          <h3>林舟</h3>
+          <div class="role">摄影指导</div>
+          <p>擅长城市纪实与夜景长曝光，主导自产内地拍多个内地城市影像项目。</p>
+          <button class="person-link" type="button" data-person="林舟" data-info="摄影指导，入行 12 年，负责自产内地拍城市纪实与产业纪录方向的镜头设计与现场执行，长期关注内地老城区与工业现场的视觉表达。">查看创作信息</button>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=70" alt="自产内地拍纪录片导演苏禾的工作肖像" loading="lazy" width="200" height="200">
+          <h3>苏禾</h3>
+          <div class="role">纪录片导演</div>
+          <p>专注人文肖像与口述实录，习惯用长时间相处换取自然表达。</p>
+          <button class="person-link" type="button" data-person="苏禾" data-info="纪录片导演，负责自产内地拍人文肖像方向的选题与访谈结构，主张以陪伴式拍摄代替指令式调度，作品多次用于内地城市文化交流展映。">查看创作信息</button>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=70" alt="自产内地拍后期调色师程野的工作肖像" loading="lazy" width="200" height="200">
+          <h3>程野</h3>
+          <div class="role">后期与调色</div>
+          <p>把控自产内地拍成片色彩一致性，让不同场景的素材落在同一视觉基调上。</p>
+          <button class="person-link" type="button" data-person="程野" data-info="后期与调色负责人，建立自产内地拍的色彩与交付规范，负责成片调色、声音整理与多平台版本输出，保证内地原创影像在不同终端上观感统一。">查看创作信息</button>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=70" alt="自产内地拍制片统筹顾南的工作肖像" loading="lazy" width="200" height="200">
+          <h3>顾南</h3>
+          <div class="role">制片统筹</div>
+          <p>负责勘景、排期与拍摄许可协调，是自产内地拍项目落地的关键一环。</p>
+          <button class="person-link" type="button" data-person="顾南" data-info="制片统筹，负责自产内地拍项目的勘景、排期、器材与人员协调，熟悉内地多地的拍摄流程与场地沟通，确保自主拍摄计划按节点推进。">查看创作信息</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Journal</span>
+        <h2 id="newsTitle">自产内地拍影像资讯</h2>
+        <p>记录项目进展、创作方法与行业观察，帮助你了解自产内地拍最近在拍什么、为什么这样拍。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date">12<small>月 03 日</small></div>
+          <div>
+            <h3><span class="tag">项目进展</span>《晨巷》第二季完成内地三城补拍</h3>
+            <p>自产内地拍摄影组在三个内地城市完成清晨时段的补拍，新增摊主访谈与声音采集素材，预计本月底进入剪辑。此次补拍延续自主拍摄流程，全部机位与录音由团队自有设备完成，保证素材可追溯。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11<small>月 21 日</small></div>
+          <div>
+            <h3><span class="tag">创作方法</span>如何在产业现场保持拍摄不打扰</h3>
+            <p>自产内地拍在制造业车间拍摄时采用小机组、长焦与固定机位结合的方式，减少对生产节奏的影响。团队总结了一套「先观察、后开机」的现场守则，并整理成可复用的拍摄清单，供内地原创摄影同行参考。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11<small>月 09 日</small></div>
+          <div>
+            <h3><span class="tag">合作动态</span>与内地城市文化机构达成影像共建计划</h3>
+            <p>自产内地拍将与内地多家文化机构合作，围绕城市记忆与手工艺主题开展年度影像共建。首批合作包括匠人口述纪录与老街区影像档案，所有内容由自产内地拍团队自主拍摄并统一归档。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">10<small>月 28 日</small></div>
+          <div>
+            <h3><span class="tag">行业观察</span>国产自主拍摄为何越来越被需要</h3>
+            <p>当影像成为品牌与城市表达的重要载体，素材来源是否清晰、拍摄是否自主，直接影响传播的可信度。自产内地拍在实践中发现，来自内地真实场景的原创画面，往往比精致但同质化的素材更能建立长期信任。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head" style="max-width:44rem;margin-left:auto;margin-right:auto;text-align:center">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于自产内地拍的常见问题</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">自产内地拍的「自主拍摄」具体指什么？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>指从选题、勘景、拍摄到后期，均由自产内地拍自有团队使用自有或可控器材完成，不使用来源不明的第三方素材。所有成片都保留拍摄记录，便于合作方核验与后续使用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">内地原创摄影作品可以用于商业合作吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以。自产内地拍根据使用场景提供不同授权方案，包括品牌宣传、城市推广与内容平台分发。具体范围、期限与地域会在合作前以书面形式确认，避免版权争议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">拍摄项目通常需要多长周期？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>短篇纪实一般 2 至 4 周，涉及多地勘景与长时间跟拍的项目为 6 至 10 周。自产内地拍会在立项时给出明确排期与样片节点，并根据天气与现场条件做弹性调整。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何向自产内地拍投稿或自荐？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以点击页面右上角的「投稿入口」或页面底部的合作表单，提交作品链接与拍摄说明。我们会在一周内回复是否进入选题讨论，通过后会安排一次线上沟通，了解你的拍摄计划与可用档期。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Collaborate</span>
+        <h2 id="contactTitle">与自产内地拍一起完成下一次拍摄</h2>
+        <p>无论你是品牌方、文化机构，还是希望加入自产内地拍的创作者，都可以从这里开始。留下你的需求，我们会用清晰的排期与可执行的方案回应。</p>
+      </div>
+      <div class="contact-grid">
+        <div>
+          <ul class="info-list">
+            <li><span class="k">合作方向</span><span>品牌纪录、城市影像、匠人口述、内地原创摄影授权</span></li>
+            <li><span class="k">服务范围</span><span>内地主要城市与地区，支持多地联动拍摄</span></li>
+            <li><span class="k">响应时间</span><span>工作日内 24 小时回复，一周内给出初步方案</span></li>
+            <li><span class="k">联系邮箱</span><span>hello@zichannedipai.example</span></li>
+          </ul>
+          <div class="share-box">
+            <button class="btn" type="button" id="copyLink">复制本页链接</button>
+            <button class="btn" type="button" id="shareTip">分享给同事</button>
+            <button class="btn" type="button" id="reportBtn">举报内容</button>
+          </div>
+        </div>
+        <div class="form-card">
+          <form id="coopForm" novalidate>
+            <label for="fName">称呼</label>
+            <input id="fName" name="name" type="text" placeholder="你的称呼或机构名" autocomplete="name">
+            <label for="fMail">联系邮箱</label>
+            <input id="fMail" name="email" type="email" placeholder="用于接收方案与排期" autocomplete="email">
+            <label for="fMsg">拍摄需求</label>
+            <textarea id="fMsg" name="message" placeholder="简单描述项目主题、希望拍摄的内地场景与预计时间"></textarea>
+            <button class="btn" type="submit" style="background:#ffc79f;color:#0b3735">提交合作意向</button>
+            <p class="form-note">提交即表示你同意我们就该项目与你联系。本页为品牌展示页面，表单为前端演示反馈。</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>自产内地拍</h3>
+        <p>立足内地的原创影像平台，坚持国产自主拍摄，用真实镜头记录城市、人文与产业现场。自产内地拍，让每一帧都有出处。</p>
+      </div>
+      <div>
+        <h3>内容</h3>
+        <ul>
+          <li><a href="#works">作品精选</a></li>
+          <li><a href="#about">平台理念</a></li>
+          <li><a href="#team">创作团队</a></li>
+          <li><a href="#news">影像资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务</h3>
+        <ul>
+          <li><a href="#contact">品牌纪录拍摄</a></li>
+          <li><a href="#contact">内地原创摄影授权</a></li>
+          <li><a href="#contact">城市影像共建</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注</h3>
+        <ul>
+          <li><a href="#top">微博 · 自产内地拍</a></li>
+          <li><a href="#top">抖音 · 自产内地拍</a></li>
+          <li><a href="#contact">投稿与自荐</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 自产内地拍 · 内地原创影像平台</span>
+      <span>关键词：自产内地拍 · 国产自主拍摄 · 内地原创摄影</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <button class="btn" id="modalOk" type="button" style="margin-top:.6rem">知道了</button>
+  </div>
+</div>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var menuToggle = document.getElementById('menuToggle');
+  var navMain = document.getElementById('navMain');
+  menuToggle.addEventListener('click', function(){
+    var open = navMain.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕' : '☰';
+  });
+  navMain.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navMain.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+    }
+  });
+
+  /* filter works */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filterBar .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      emptyTip.classList.toggle('show', shown === 0);
+    });
+  });
+
+  /* likes */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? (n + 1) : (n - 1);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      toast(liked ? '已点赞这件自产内地拍作品' : '已取消点赞');
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* modal helper */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('show');
+    document.getElementById('modalOk').focus();
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* person info */
+  document.querySelectorAll('.person-link').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      openModal('自产内地拍 · ' + btn.getAttribute('data-person'), btn.getAttribute('data-info'));
+    });
+  });
+
+  /* submit entry */
+  document.getElementById('openSubmit').addEventListener('click', function(){
+    openModal('投稿入口', '欢迎向自产内地拍投稿。请在合作表单中留下称呼、邮箱与作品链接，并简要说明拍摄的内地场景与时间安排。我们会在工作日内回复是否进入选题讨论。');
+  });
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    var done = function(){ toast('已复制本页链接，可分享给同事'); };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url, done); });
+    } else {
+      fallbackCopy(url, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); cb(); } catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* share */
+  document.getElementById('shareTip').addEventListener('click', function(){
+    toast('分享提示：把本页链接发给同事，即可一起查看自产内地拍作品');
+  });
+
+  /* report */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('举报反馈', '如果你发现页面内容存在版权或信息问题，请发送邮件至 hello@zichannedipai.example，并附上页面链接与具体说明。自产内地拍核实后会尽快处理并回复。');
+  });
+
+  /* form */
+  document.getElementById('coopForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('fName').value.trim();
+    var mail = document.getElementById('fMail').value.trim();
+    var msg = document.getElementById('fMsg').value.trim();
+    if(!name){ toast('请先填写称呼'); document.getElementById('fName').focus(); return; }
+    if(!mail || mail.indexOf('@') < 0){ toast('请填写有效的联系邮箱'); document.getElementById('fMail').focus(); return; }
+    if(!msg){ toast('请简单描述拍摄需求'); document.getElementById('fMsg').focus(); return; }
+    openModal('提交成功', '感谢你的信任。自产内地拍已记录【' + name + '】的合作意向，我们会在工作日内通过邮箱与你联系，进一步确认内地拍摄场景与排期。');
+    this.reset();
+  });
+
+  /* to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
